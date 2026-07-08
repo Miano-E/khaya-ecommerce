@@ -1,0 +1,151 @@
+.login_container, .signup_container {
+
+    width: 60%;
+
+    max-width: 700px;
+
+    margin: 2rem auto;
+
+}
+
+
+
+.login_container h2, .signup_container h1 {
+
+    font-size: 1.6rem;
+
+    color: #000;
+
+    padding-bottom: 0.5em;
+
+    margin-bottom: .8em;
+
+}
+
+p.check {
+    margin-block: 8px 0;
+}
+
+.acc {
+    color: #6a7bca;
+}
+
+
+
+form {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #F1F7FA;
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+form > label ~ label,
+form .password-input-container {
+    margin-block: 0.5em 0.2em;
+    font-size: 1.1rem;
+    color: #000;
+}
+
+
+form input, form button {
+    padding: 0.5em;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form input {
+    background-color: #fff;
+}
+
+
+
+form input:focus {
+    border: 1px solid #247ba0;
+    box-shadow: 0 0 8px #247ba0;
+    outline: none;
+}
+
+form button {
+    background-color: #247ba0;
+    color: white;
+    border: none;
+    padding: 0.5em;
+    font-size: 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #195a74;
+}
+
+
+/* Error message styles */
+.login_container .error, .signup_container .error {
+    color: red;
+    margin-bottom: 8px;
+}
+
+.login_container .checkbox-remember-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;     
+    margin-block: 12px;
+    padding: 5px 0;  
+}
+
+.login_container .checkbox-remember-container input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;          
+    cursor: pointer;
+    accent-color: #247ba0;
+}
+
+.login_container .checkbox-remember-container label {
+    font-size: 16px;
+    cursor: pointer;
+    user-select: none; 
+    display: inline-block;
+    margin: 0;       
+}
+
+.password-input-container {
+    position: relative;
+}
+
+.password-input-container input {
+    width: calc(100% - 1px);
+    padding-right: 35px; 
+    box-sizing: border-box; 
+}
+
+.password-input-container .password-toggle {
+    position: absolute;
+    top: 70%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #247ba0;
+}
+
+@media (max-width : 640px) {
+
+    .login_container, .signup_container {
+        width: 97%;        
+    }
+
+    form {
+        box-sizing: border-box;
+        min-height: 150px;
+        padding: .9em;
+    }
+
+}

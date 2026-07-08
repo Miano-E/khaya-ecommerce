@@ -1,0 +1,230 @@
+.back-btn {
+    position: relative;
+    display: inline-block;
+    padding: .3em 1em;
+    font-size: 1.2rem;
+    background-color: #ffffff; 
+    color: #000000;           
+    text-decoration: none;
+    font-weight: 500;
+    border: 2px solid var(--neutral--color-400);
+    border-radius: 15px;
+    overflow: hidden;          
+    z-index: 1;
+    transition: color 0.4s ease; 
+}
+
+.back-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -100%;              
+    width: 100%;
+    height: 100%;
+    background-color: var(--neutral--color-400); 
+    transition: right 0.4s ease;
+    z-index: -1;               
+}
+
+.back-btn:hover {
+    color: #ffffff;  
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover::before {
+    right: 0;                  
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+}
+
+.product_img {
+    width: 50%;
+
+}
+
+.product-summary {
+    width: 50%; 
+    padding: 0 1em;
+}
+
+.product__img {
+    margin: 0 auto;
+    width: 90%;
+    border-radius: 10px;
+    aspect-ratio: 16 / 14;
+    object-fit: cover;
+}
+
+
+.product-category {
+    color: #333;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-name {
+    font-size: 1.8rem;
+    margin-block: .1em;
+    font-weight: 500;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin-bottom: .6em;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 10px 0;
+}
+
+.continue-shopping {
+    margin-block: 1em;
+}
+
+/* Styling the quantity selector */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    border: 1px solid #247ba0;
+    border-radius: 6px;
+    padding: 0.1em 0.3em;
+    background-color: #f9f9f9;
+}
+
+/* Styling the quantity buttons */
+.quantity-btn {
+    background-color: #247ba0;
+    color: #fff;
+    border: none;
+    padding: 0 0.4em;
+    font-size: 1rem; 
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.quantity-btn:hover {
+    background-color: #1a5e79; 
+}
+
+#quantity-display {
+    width: 2em;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 0 0.2em;
+    color: #000;
+}
+
+#add-to-cart-button {
+    border-radius: 5px;
+    margin-block-end: .2rem;
+    padding: .4em 1.5em; 
+    font-size: 1.3rem;
+    background-color: var(--neutral--color-400); 
+    text-shadow: 2px 2px 4px #000000;
+    color: #fff;
+    border: none; 
+    border-left: none; 
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+.description {
+    margin-top: 2em;
+}
+
+
+.description h2 {
+    font-size: 1.6rem;
+    margin-bottom: .4em;
+}
+
+.description p {
+    font-size: 1.4rem;
+}
+
+
+
+.related-products-container {
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.related-products-title  {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}   
+
+.related-products-grid {
+    display: grid;
+    grid-gap: .7em;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+
+
+
+
+
+@media(max-width: 560px) {
+    .product-details {
+        flex-direction: column;
+    }
+
+     .return-cart-btn {
+        margin-block: 1rem 0.5rem; 
+        display: block;
+        width: max-content; 
+    }
+
+    .back-btn {
+        padding: 0.5em 1.2em;
+        font-size: 1rem;     
+        border-radius: 20px;  
+        display: inline-flex;  
+        align-items: center;
+        gap: 0.4rem;          
+    }
+
+    .product_img {
+        margin-bottom: 1em;
+    }
+
+    .product__img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .product-summary,
+    .product_img {
+        width: 100%;
+    
+    }
+
+    .related-products-grid {
+        gap: 0.5rem 0.2rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .related-product-img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .card .card-content .card-title {
+        line-height: 1.2;
+    }
+}
